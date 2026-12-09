@@ -12,10 +12,9 @@ DEPENDS = "\
     zmusic \
     "
 
-SRC_URI = "git://github.com/ZDoom/gzdoom.git;protocol=http;nobranch=1"
-SRCREV = "6ce809efe2902e43ceaa7031b875225d3a0367de"
+SRC_URI = "git://github.com/ZDoom/gzdoom.git;protocol=https;nobranch=1"
+SRCREV = "99aa489d09015a95bb78df2b30ede29f328cc874"
 
-S = "${WORKDIR}/git"
 
 inherit features_check pkgconfig
 
@@ -29,3 +28,6 @@ PACKAGECONFIG[vulkan] = "-DHAVE_VULKAN=ON,-DHAVE_VULKAN=OFF,vulkan-loader vulkan
 PACKAGECONFIG[gles2] = "-DHAVE_GLES2=ON,-DHAVE_GLES2=OFF"
 
 require zdoom.inc
+
+# Generated parser sources (lemon, re2c) carry their build path.
+INSANE_SKIP:${PN}-src += "buildpaths"
