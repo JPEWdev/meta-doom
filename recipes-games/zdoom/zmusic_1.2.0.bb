@@ -1,5 +1,5 @@
 SUMMARY = "GZDoom Music Library"
-HOMEPAGE = "https://github.com/coelckers/ZMusic"
+HOMEPAGE = "https://github.com/ZDoom/ZMusic"
 SECTION = "games"
 LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://licenses/gplv3.txt;md5=1ebbd3e34237af26da5dc08a4e440464"
@@ -10,15 +10,14 @@ DEPENDS = "\
     zlib \
 "
 
-SRC_URI = "git://github.com/coelckers/ZMusic.git;protocol=http;branch=${BRANCH}"
-SRCREV = "fc30a8f1e4350dba68e23bb702dfa24df3fe525e"
+SRC_URI = "git://github.com/ZDoom/ZMusic.git;protocol=https;branch=${BRANCH}"
+SRCREV = "ac3e232b001129c740b7b65196ae0e1b13b82513"
 BRANCH = "master"
 
 STAGING_NATIVE_BUILDDIR = "${TMPDIR}/work-shared/native/${BPN}"
 
 B:class-native = "${STAGING_NATIVE_BUILDDIR}"
 
-S = "${WORKDIR}/git"
 
 inherit cmake pkgconfig
 

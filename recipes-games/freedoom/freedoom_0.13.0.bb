@@ -1,12 +1,12 @@
 SUMMARY = "Free content first person shooter game"
 HOMEPAGE = "https://freedoom.github.io/"
 LICENSE = "BSD-3-Clause"
-LIC_FILES_CHKSUM = "file://COPYING.txt;md5=038918b78710d44563f923bd8119f814"
+LIC_FILES_CHKSUM = "file://COPYING.txt;md5=8fc7d0c4df94d13fa3802cf4bc9da382"
 
 INHIBIT_DEFAULT_DEPS = "1"
 
 SRC_URI = "https://github.com/freedoom/freedoom/releases/download/v${PV}/${BPN}-${PV}.zip"
-SRC_URI[sha256sum] = "f42c6810fc89b0282de1466c2c9c7c9818031a8d556256a6db1b69f6a77b5806"
+SRC_URI[sha256sum] = "3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59"
 
 WADS = "freedoom1.wad freedoom2.wad"
 
