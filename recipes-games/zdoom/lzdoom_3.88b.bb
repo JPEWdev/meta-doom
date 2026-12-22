@@ -6,7 +6,7 @@ SECTION = "games"
 
 DEPENDS = "\
     libsdl2 \
-    bzip2-replacement-native \
+    bzip2-native \
     "
 
 PROVIDES = "virtual/zdoom"
@@ -17,7 +17,7 @@ SRC_URI = "\
     "
 SRC_URI[sha256sum] = "fc2b6657ff19fb4df58308966bb92f50cb1fe0d5876142dc17770c6f4a99a006"
 
-S = "${WORKDIR}/gzdoom-${PV}"
+S = "${UNPACKDIR}/gzdoom-${PV}"
 
 inherit features_check
 
