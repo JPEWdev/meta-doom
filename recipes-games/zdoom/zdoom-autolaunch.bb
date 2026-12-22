@@ -3,7 +3,7 @@ LICENSE = "MIT"
 SECTION = "games"
 LIC_FILES_CHKSUM := "file://${THISDIR}/../../LICENSE;md5=ca1afe7e49b8188eae3446b0898b6834"
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 SRC_URI = "\
     file://zdoom.service \

@@ -6,7 +6,7 @@ SECTION = "games"
 
 DEPENDS = "\
     libsdl2 \
-    bzip2-replacement-native \
+    bzip2-native \
     "
 
 PROVIDES = "virtual/zdoom"

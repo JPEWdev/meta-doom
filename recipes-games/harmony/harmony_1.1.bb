@@ -5,7 +5,7 @@ LICENSE = "CLOSED"
 # Free as in beer, not as in speech
 LICENSE_FLAGS = "nonfree"
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 SRC_URI = "http://heroestospare.com/rabotik/${BPN}v${PV}.zip"
 SRC_URI[sha256sum] = "efe0f2914858abb3b8131b7479a5d0c3f97a7895c51be21859ed5f4eeaba0823"
